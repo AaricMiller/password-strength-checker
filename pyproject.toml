@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-strength-checker"
+version = "1.0.0"
+description = "Estimate password strength with pattern detection and k-anonymity breach checking."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+pwcheck = "password_checker.cli:main"
+
+[tool.setuptools]
+packages = ["password_checker"]
+
+[tool.setuptools.package-data]
+password_checker = ["common_passwords.txt"]
