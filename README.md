@@ -45,7 +45,7 @@ Enter a password to check (input is hidden):
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/password-strength-checker.git
+git clone https://github.com/AaricMiller/password-strength-checker.git
 cd password-strength-checker
 pip install .
 ```
